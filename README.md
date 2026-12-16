@@ -66,14 +66,6 @@ The model never needs retraining for new matches: it simply replays all results 
 | `src/predict.py` | Forecasts upcoming matches from current skills; can add new results (`--results`) |
 | `src/run.py` | Tunes the filter's hyperparameters on 2022–23 (Nelder–Mead on log loss), scores all models on 2024–25, runs ablations (each re-tuned) |
 
-## Status
-
-- [x] Step 1: data pipeline (TennisMyLife data, 1991–2025; 98% of matches have serve stats)
-- [x] Step 2: baselines
-- [x] Step 3: Bayesian filter + Markov chain conversion + tuning + ablations
-- [ ] Step 4: second-stage learned model (logistic regression / XGBoost on posterior skills + form, fatigue, H2H)
-- [ ] Step 5: analysis (reliability diagrams, splits by surface/level/format, uncertainty vs error, sensitivity, skill trajectories, sets prediction, odds comparison)
-
 ## Real ATP results (test seasons 2024–25, 5,270 matches)
 
 | Model | Accuracy | Log loss | Brier | ECE |
