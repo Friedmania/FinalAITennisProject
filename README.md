@@ -1,7 +1,7 @@
 # Tennis match prediction with a Bayesian dynamic skill model
 
 CS 5100 final project, Alex Friedman.
-
+Formatted code is in tennis_project.zip. All individual files are uploaded here for record.
 ## Setup (once)
 
 1. Install Python 3.10 or newer.
