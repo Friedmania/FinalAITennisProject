@@ -1,0 +1,95 @@
+{
+  "params": {
+    "alpha": 0.5455030739770547,
+    "prior_mean": -0.06777817938666114,
+    "prior_sd": 0.09999374377785801,
+    "surf_sd": 0.05064142711782766,
+    "drift_sd": 0.007421959944004952,
+    "surf_drift_sd": 0.007974148261849568,
+    "overdispersion": 2.010365472102348,
+    "use_points": true,
+    "use_surface": true,
+    "dynamic": true
+  },
+  "ablation_params": {
+    "Ablation: no surface offsets": {
+      "alpha": 0.5455030739770547,
+      "prior_mean": -0.06988200296101305,
+      "prior_sd": 0.08421992055028465,
+      "surf_sd": 0.04104433354034215,
+      "drift_sd": 0.006245804084035023,
+      "surf_drift_sd": 0.008826342582960625,
+      "overdispersion": 1.6631915174415632,
+      "use_points": true,
+      "use_surface": false,
+      "dynamic": true
+    },
+    "Ablation: static skills (no drift)": {
+      "alpha": 0.5455030739770547,
+      "prior_mean": -0.06496093308233468,
+      "prior_sd": 0.06568850305275067,
+      "surf_sd": 0.04282268763961142,
+      "drift_sd": 0.01077127382203981,
+      "surf_drift_sd": 0.0075193555354780995,
+      "overdispersion": 2.008726477339631,
+      "use_points": true,
+      "use_surface": true,
+      "dynamic": false
+    },
+    "Ablation: match results only (no serve points)": {
+      "alpha": 0.5455030739770547,
+      "prior_mean": -0.06079280795818409,
+      "prior_sd": 0.3728891073126652,
+      "surf_sd": 0.04210249853440575,
+      "drift_sd": 0.005269350096990874,
+      "surf_drift_sd": 0.01852845753507987,
+      "overdispersion": 1.712738901288617,
+      "use_points": false,
+      "use_surface": true,
+      "dynamic": true
+    }
+  },
+  "alpha_rate": 0.6330916418538554,
+  "log_loss_diff_vs_bayesian (negative = Bayesian better)": {
+    "ATP ranking": {
+      "mean_diff": -0.01697331445049439,
+      "ci_low": -0.025853675479548314,
+      "ci_high": -0.00815901630839956
+    },
+    "Elo": {
+      "mean_diff": -0.014497274059367342,
+      "ci_low": -0.021535490031228836,
+      "ci_high": -0.007834796359323324
+    },
+    "Surface Elo": {
+      "mean_diff": -0.010768026446464492,
+      "ci_low": -0.016807405898698908,
+      "ci_high": -0.005116528293485918
+    },
+    "Glicko-2": {
+      "mean_diff": -0.013340540651600051,
+      "ci_low": -0.021130002538466114,
+      "ci_high": -0.0059165405001315695
+    },
+    "Bayesian (plug-in mean)": {
+      "mean_diff": -0.003920397821271083,
+      "ci_low": -0.005275238003706084,
+      "ci_high": -0.002598872340611611
+    },
+    "Ablation: no surface offsets": {
+      "mean_diff": -0.004483895945539961,
+      "ci_low": -0.008059101933321936,
+      "ci_high": -0.001137492769211987
+    },
+    "Ablation: static skills (no drift)": {
+      "mean_diff": -0.021468910557170127,
+      "ci_low": -0.02835326873724501,
+      "ci_high": -0.014849169889307417
+    },
+    "Ablation: match results only (no serve points)": {
+      "mean_diff": -0.004597097840756157,
+      "ci_low": -0.010586383517548023,
+      "ci_high": 0.001332164072814423
+    }
+  }
+}
